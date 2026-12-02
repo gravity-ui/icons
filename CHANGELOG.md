@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.24.1](https://github.com/gravity-ui/icons/compare/v2.24.0...v2.24.1) (2026-12-02)
+
+
+### chore
+
+* bump version ([a49df25](https://github.com/gravity-ui/icons/commit/a49df25920d568537379845979f8fd0e707ff318))
+
 ## [2.24.0](https://github.com/gravity-ui/icons/compare/v2.23.1...v2.24.0) (2026-11-23)
 
 
