@@ -6061,6 +6061,16 @@
       ]
     },
     {
+      "name": "layout-split-rows-mixed",
+      "style": "regular",
+      "svgName": "layout-split-rows-mixed",
+      "componentName": "LayoutSplitRowsMixed",
+      "keywords": [],
+      "categories": [
+        "unassigned"
+      ]
+    },
+    {
       "name": "layout-split-side-content-left",
       "style": "regular",
       "svgName": "layout-split-side-content-left",
