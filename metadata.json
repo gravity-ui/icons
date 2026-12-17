@@ -6017,6 +6017,23 @@
       ]
     },
     {
+      "name": "layout-side-content-left-closed",
+      "style": "regular",
+      "svgName": "layout-side-content-left-closed",
+      "componentName": "LayoutSideContentLeftClosed",
+      "keywords": [
+        "desktop",
+        "window",
+        "sidebar",
+        "panel",
+        "closed",
+        "collapse"
+      ],
+      "categories": [
+        "layout"
+      ]
+    },
+    {
       "name": "layout-side-content-right",
       "style": "regular",
       "svgName": "layout-side-content-right",
@@ -6025,6 +6042,23 @@
         "desktop",
         "table",
         "window"
+      ],
+      "categories": [
+        "layout"
+      ]
+    },
+    {
+      "name": "layout-side-content-right-closed",
+      "style": "regular",
+      "svgName": "layout-side-content-right-closed",
+      "componentName": "LayoutSideContentRightClosed",
+      "keywords": [
+        "desktop",
+        "window",
+        "sidebar",
+        "panel",
+        "closed",
+        "collapse"
       ],
       "categories": [
         "layout"
