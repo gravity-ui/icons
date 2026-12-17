@@ -517,6 +517,7 @@ export {default as LayoutSideContentRight} from './LayoutSideContentRight';
 export {default as LayoutSplitColumns} from './LayoutSplitColumns';
 export {default as LayoutSplitColumns3} from './LayoutSplitColumns3';
 export {default as LayoutSplitRows} from './LayoutSplitRows';
+export {default as LayoutSplitRowsMixed} from './LayoutSplitRowsMixed';
 export {default as LayoutSplitSideContentLeft} from './LayoutSplitSideContentLeft';
 export {default as LayoutSplitSideContentRight} from './LayoutSplitSideContentRight';
 export {default as LayoutTabs} from './LayoutTabs';
