@@ -1875,7 +1875,8 @@
       "componentName": "ChevronsCollapseVerticalFromLines",
       "keywords": [],
       "categories": [
-        "unassigned"
+        "arrows",
+        "layout"
       ]
     },
     {
@@ -1995,7 +1996,8 @@
       "componentName": "ChevronsExpandVerticalToLines",
       "keywords": [],
       "categories": [
-        "unassigned"
+        "arrows",
+        "layout"
       ]
     },
     {
@@ -3522,7 +3524,7 @@
       "componentName": "Cookie",
       "keywords": [],
       "categories": [
-        "unassigned"
+        "food"
       ]
     },
     {
@@ -5714,11 +5716,9 @@
       "style": "regular",
       "svgName": "incognito",
       "componentName": "Incognito",
-      "keywords": [
-        "anonymous"
-      ],
+      "keywords": [],
       "categories": [
-        "unassigned"
+        "security"
       ]
     },
     {
@@ -6055,6 +6055,16 @@
       "style": "regular",
       "svgName": "layout-split-rows",
       "componentName": "LayoutSplitRows",
+      "keywords": [],
+      "categories": [
+        "layout"
+      ]
+    },
+    {
+      "name": "layout-split-rows-mixed",
+      "style": "regular",
+      "svgName": "layout-split-rows-mixed",
+      "componentName": "LayoutSplitRowsMixed",
       "keywords": [],
       "categories": [
         "layout"
@@ -6627,7 +6637,7 @@
       "componentName": "LogoYandexAiStudio",
       "keywords": [],
       "categories": [
-        "unassigned"
+        "brands"
       ]
     },
     {
@@ -6647,7 +6657,7 @@
       "componentName": "LogoYandexId",
       "keywords": [],
       "categories": [
-        "unassigned"
+        "brands"
       ]
     },
     {
@@ -8632,12 +8642,9 @@
       "style": "regular",
       "svgName": "subscript",
       "componentName": "Subscript",
-      "keywords": [
-        "text",
-        "font"
-      ],
+      "keywords": [],
       "categories": [
-        "unassigned"
+        "text"
       ]
     },
     {
