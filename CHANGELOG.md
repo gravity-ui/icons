@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.0](https://github.com/gravity-ui/icons/compare/v2.24.1...v2.25.0) (2026-12-22)
+
+
+### Features
+
+* sync icons ([#118](https://github.com/gravity-ui/icons/issues/118)) ([643a9a9](https://github.com/gravity-ui/icons/commit/643a9a99bb2d6094fef24ee3a6e4cdd57171dc2b))
+
 ## [2.24.1](https://github.com/gravity-ui/icons/compare/v2.24.0...v2.24.1) (2026-12-02)
 
 
