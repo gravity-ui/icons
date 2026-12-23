@@ -5722,6 +5722,22 @@
       ]
     },
     {
+      "name": "infinity",
+      "style": "regular",
+      "svgName": "infinity",
+      "componentName": "Infinity",
+      "keywords": [
+        "infinite",
+        "unlimited",
+        "forever",
+        "loop",
+        "persistent"
+      ],
+      "categories": [
+        "math"
+      ]
+    },
+    {
       "name": "italic",
       "style": "regular",
       "svgName": "italic",
