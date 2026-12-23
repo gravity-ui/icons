@@ -31,10 +31,12 @@ async function run() {
             const name = getComponentName(id);
             const code = await fs.readFile(file, 'utf8');
             const iconFile = path.join(ICONS_DIR, `${name}.tsx`);
+            // Keep the public Infinity export without shadowing the numeric global.
+            const componentName = name === 'Infinity' ? 'InfinityIcon' : name;
             const content = await transform(
                 code,
                 {typescript: true, plugins: ['@svgr/plugin-jsx']},
-                {componentName: name},
+                {componentName},
             );
             const prettyContent = await prettify(content, iconFile);
 

@@ -488,6 +488,7 @@ export {default as HourglassStart} from './HourglassStart';
 export {default as House} from './House';
 export {default as HouseFill} from './HouseFill';
 export {default as Incognito} from './Incognito';
+export {default as Infinity} from './Infinity';
 export {default as Italic} from './Italic';
 export {default as Key} from './Key';
 export {default as Keyboard} from './Keyboard';
